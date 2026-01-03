@@ -1,0 +1,7 @@
+{
+  "name": "Hector The Barber - The Barber Bus",
+  "description": "A premium, classic website for Los Angeles's most unique mobile barbershop—a yellow school bus near USC. Book appointments, explore services, and get AI-powered grooming advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
